@@ -1,0 +1,625 @@
+{
+ "contents": {
+  "singleColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "gridRenderer": {
+           "items": [
+            {
+             "musicTwoRowItemRenderer": {
+              "thumbnailRenderer": {
+               "musicThumbnailRenderer": {
+                "thumbnail": {
+                 "thumbnails": [
+                  {
+                   "url": "https://yt3.googleusercontent.com/M1zHN5a-y4FXoMKE4jx324t0Lm-hy4IbcUK4mBtcf9UBkT4qWzXGrr0GQlz-lMPq2uk-GRUwiYj4D3Gd=w226-h226-l90-rj",
+                   "width": 226,
+                   "height": 226
+                  },
+                  {
+                   "url": "https://yt3.googleusercontent.com/M1zHN5a-y4FXoMKE4jx324t0Lm-hy4IbcUK4mBtcf9UBkT4qWzXGrr0GQlz-lMPq2uk-GRUwiYj4D3Gd=w544-h544-l90-rj",
+                   "width": 544,
+                   "height": 544
+                  }
+                 ]
+                },
+                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+               }
+              },
+              "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+              "title": {
+               "runs": [
+                {
+                 "text": "Blue Christmas: The Complete Elvis Christmas Collection",
+                 "navigationEndpoint": {
+                  "browseEndpoint": {
+                   "browseId": "MPREb_bdgmTcizo8e",
+                   "params": "ggMrGilPTEFLNXV5X2xMd1VCWExQTWJTTnRJOG1uRldTZ2xMSENtdHlGYkJ4MA%3D%3D",
+                   "browseEndpointContextSupportedConfigs": {
+                    "browseEndpointContextMusicConfig": {
+                     "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                    }
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              "subtitle": {
+               "runs": [
+                {
+                 "text": "Album"
+                },
+                {
+                 "text": " • "
+                },
+                {
+                 "text": "2026"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "MPREb_bdgmTcizo8e",
+                "params": "ggMrGilPTEFLNXV5X2xMd1VCWExQTWJTTnRJOG1uRldTZ2xMSENtdHlGYkJ4MA%3D%3D",
+                "browseEndpointContextSupportedConfigs": {
+                 "browseEndpointContextMusicConfig": {
+                  "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                 }
+                }
+               }
+              },
+              "thumbnailOverlay": {
+               "musicItemThumbnailOverlayRenderer": {
+                "background": {
+                 "verticalGradient": {
+                  "gradientLayerColors": [
+                   "2147483648",
+                   "0",
+                   "0"
+                  ]
+                 }
+                },
+                "content": {
+                 "musicPlayButtonRenderer": {
+                  "playNavigationEndpoint": {
+                   "watchPlaylistEndpoint": {
+                    "playlistId": "OLAK5uy_lLwUBXLPMbSNtI8mnFWSglLHCmtyFbBx0"
+                   }
+                  },
+                  "playIcon": {
+                   "iconType": "PLAY_ARROW"
+                  },
+                  "pauseIcon": {
+                   "iconType": "PAUSE"
+                  },
+                  "iconColor": 4294967295,
+                  "backgroundColor": 2566914048,
+                  "activeBackgroundColor": 4278190080,
+                  "loadingIndicatorColor": 14745645,
+                  "playingIcon": {
+                   "iconType": "VOLUME_UP"
+                  },
+                  "iconLoadingColor": 1308622847,
+                  "activeScaleFactor": 1.2,
+                  "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                  "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF",
+                  "accessibilityPlayData": {
+                   "accessibilityData": {
+                    "label": "Play Blue Christmas: The Complete Elvis Christmas Collection"
+                   }
+                  },
+                  "accessibilityPauseData": {
+                   "accessibilityData": {
+                    "label": "Pause Blue Christmas: The Complete Elvis Christmas Collection"
+                   }
+                  }
+                 }
+                },
+                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+               }
+              }
+             }
+            },
+            {
+             "musicTwoRowItemRenderer": {
+              "thumbnailRenderer": {
+               "musicThumbnailRenderer": {
+                "thumbnail": {
+                 "thumbnails": [
+                  {
+                   "url": "https://yt3.googleusercontent.com/u-yJ1Lata5iTWglMHvWyQ6BBbVCiqOTgLxRBULICG-uJfTqSB-NQ9deVKJy1lxBPzy8OJ3gSR99nvzy3=w226-h226-l90-rj",
+                   "width": 226,
+                   "height": 226
+                  },
+                  {
+                   "url": "https://yt3.googleusercontent.com/u-yJ1Lata5iTWglMHvWyQ6BBbVCiqOTgLxRBULICG-uJfTqSB-NQ9deVKJy1lxBPzy8OJ3gSR99nvzy3=w544-h544-l90-rj",
+                   "width": 544,
+                   "height": 544
+                  }
+                 ]
+                },
+                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+               }
+              },
+              "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+              "title": {
+               "runs": [
+                {
+                 "text": "EPiC: Elvis Presley in Concert - Original Motion Picture Soundtrack",
+                 "navigationEndpoint": {
+                  "browseEndpoint": {
+                   "browseId": "MPREb_y3v06GKfi0D",
+                   "params": "ggMrGilPTEFLNXV5X21VWHo3M2w0Z2l6Qk14NmlqRzZrOEQ0cmplVWRMT1Mtaw%3D%3D",
+                   "browseEndpointContextSupportedConfigs": {
+                    "browseEndpointContextMusicConfig": {
+                     "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                    }
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              "subtitle": {
+               "runs": [
+                {
+                 "text": "Album"
+                },
+                {
+                 "text": " • "
+                },
+                {
+                 "text": "2026"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "MPREb_y3v06GKfi0D",
+                "params": "ggMrGilPTEFLNXV5X21VWHo3M2w0Z2l6Qk14NmlqRzZrOEQ0cmplVWRMT1Mtaw%3D%3D",
+                "browseEndpointContextSupportedConfigs": {
+                 "browseEndpointContextMusicConfig": {
+                  "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                 }
+                }
+               }
+              },
+              "thumbnailOverlay": {
+               "musicItemThumbnailOverlayRenderer": {
+                "background": {
+                 "verticalGradient": {
+                  "gradientLayerColors": [
+                   "2147483648",
+                   "0",
+                   "0"
+                  ]
+                 }
+                },
+                "content": {
+                 "musicPlayButtonRenderer": {
+                  "playNavigationEndpoint": {
+                   "watchPlaylistEndpoint": {
+                    "playlistId": "OLAK5uy_mUXz73l4gizBMx6ijG6k8D4rjeUdLOS-k"
+                   }
+                  },
+                  "playIcon": {
+                   "iconType": "PLAY_ARROW"
+                  },
+                  "pauseIcon": {
+                   "iconType": "PAUSE"
+                  },
+                  "iconColor": 4294967295,
+                  "backgroundColor": 2566914048,
+                  "activeBackgroundColor": 4278190080,
+                  "loadingIndicatorColor": 14745645,
+                  "playingIcon": {
+                   "iconType": "VOLUME_UP"
+                  },
+                  "iconLoadingColor": 1308622847,
+                  "activeScaleFactor": 1.2,
+                  "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                  "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF",
+                  "accessibilityPlayData": {
+                   "accessibilityData": {
+                    "label": "Play EPiC: Elvis Presley in Concert - Original Motion Picture Soundtrack"
+                   }
+                  },
+                  "accessibilityPauseData": {
+                   "accessibilityData": {
+                    "label": "Pause EPiC: Elvis Presley in Concert - Original Motion Picture Soundtrack"
+                   }
+                  }
+                 }
+                },
+                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+               }
+              }
+             }
+            },
+            {
+             "musicTwoRowItemRenderer": {
+              "thumbnailRenderer": {
+               "musicThumbnailRenderer": {
+                "thumbnail": {
+                 "thumbnails": [
+                  {
+                   "url": "https://yt3.googleusercontent.com/nCcz9AFu-fzAPi4gh-oDUeRYzPI53q_4i6f1smTsTtAxkar4_0GlLw8V4H9UExTUHbxd9OguOwVxDrVS=w226-h226-l90-rj",
+                   "width": 226,
+                   "height": 226
+                  },
+                  {
+                   "url": "https://yt3.googleusercontent.com/nCcz9AFu-fzAPi4gh-oDUeRYzPI53q_4i6f1smTsTtAxkar4_0GlLw8V4H9UExTUHbxd9OguOwVxDrVS=w544-h544-l90-rj",
+                   "width": 544,
+                   "height": 544
+                  }
+                 ]
+                },
+                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+               }
+              },
+              "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+              "title": {
+               "runs": [
+                {
+                 "text": "Sunset Boulevard",
+                 "navigationEndpoint": {
+                  "browseEndpoint": {
+                   "browseId": "MPREb_xterLG8h4Ex",
+                   "params": "ggMrGilPTEFLNXV5X2xOOGRyLUdKSDVZSllrSWdiQ3FROXdVOTdSV0l6U0Q5cw%3D%3D",
+                   "browseEndpointContextSupportedConfigs": {
+                    "browseEndpointContextMusicConfig": {
+                     "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                    }
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              "subtitle": {
+               "runs": [
+                {
+                 "text": "Album"
+                },
+                {
+                 "text": " • "
+                },
+                {
+                 "text": "2025"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "MPREb_xterLG8h4Ex",
+                "params": "ggMrGilPTEFLNXV5X2xOOGRyLUdKSDVZSllrSWdiQ3FROXdVOTdSV0l6U0Q5cw%3D%3D",
+                "browseEndpointContextSupportedConfigs": {
+                 "browseEndpointContextMusicConfig": {
+                  "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                 }
+                }
+               }
+              },
+              "thumbnailOverlay": {
+               "musicItemThumbnailOverlayRenderer": {
+                "background": {
+                 "verticalGradient": {
+                  "gradientLayerColors": [
+                   "2147483648",
+                   "0",
+                   "0"
+                  ]
+                 }
+                },
+                "content": {
+                 "musicPlayButtonRenderer": {
+                  "playNavigationEndpoint": {
+                   "watchPlaylistEndpoint": {
+                    "playlistId": "OLAK5uy_lN8dr-GJH5YJYkIgbCqQ9wU97RWIzSD9s"
+                   }
+                  },
+                  "playIcon": {
+                   "iconType": "PLAY_ARROW"
+                  },
+                  "pauseIcon": {
+                   "iconType": "PAUSE"
+                  },
+                  "iconColor": 4294967295,
+                  "backgroundColor": 2566914048,
+                  "activeBackgroundColor": 4278190080,
+                  "loadingIndicatorColor": 14745645,
+                  "playingIcon": {
+                   "iconType": "VOLUME_UP"
+                  },
+                  "iconLoadingColor": 1308622847,
+                  "activeScaleFactor": 1.2,
+                  "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                  "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF",
+                  "accessibilityPlayData": {
+                   "accessibilityData": {
+                    "label": "Play Sunset Boulevard"
+                   }
+                  },
+                  "accessibilityPauseData": {
+                   "accessibilityData": {
+                    "label": "Pause Sunset Boulevard"
+                   }
+                  }
+                 }
+                },
+                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+               }
+              }
+             }
+            },
+            {
+             "musicTwoRowItemRenderer": {
+              "thumbnailRenderer": {
+               "musicThumbnailRenderer": {
+                "thumbnail": {
+                 "thumbnails": [
+                  {
+                   "url": "https://yt3.googleusercontent.com/4vzBQoSAyuBwusYZkBYAUS8z9SeL3Xc76TN5V8l10uLnZAGL1fsAXS4S2b3B4e__u8OqDifBymZgDtXW=w226-h226-l90-rj",
+                   "width": 226,
+                   "height": 226
+                  },
+                  {
+                   "url": "https://yt3.googleusercontent.com/4vzBQoSAyuBwusYZkBYAUS8z9SeL3Xc76TN5V8l10uLnZAGL1fsAXS4S2b3B4e__u8OqDifBymZgDtXW=w544-h544-l90-rj",
+                   "width": 544,
+                   "height": 544
+                  }
+                 ]
+                },
+                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+               }
+              },
+              "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+              "title": {
+               "runs": [
+                {
+                 "text": "MEMPHIS",
+                 "navigationEndpoint": {
+                  "browseEndpoint": {
+                   "browseId": "MPREb_B5YDFkj4g6S",
+                   "params": "ggMrGilPTEFLNXV5X21hTE8xWlBya0xFeHpndUhNcWtEaTBIa24wb25XeWZiVQ%3D%3D",
+                   "browseEndpointContextSupportedConfigs": {
+                    "browseEndpointContextMusicConfig": {
+                     "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                    }
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              "subtitle": {
+               "runs": [
+                {
+                 "text": "Album"
+                },
+                {
+                 "text": " • "
+                },
+                {
+                 "text": "2024"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "MPREb_B5YDFkj4g6S",
+                "params": "ggMrGilPTEFLNXV5X21hTE8xWlBya0xFeHpndUhNcWtEaTBIa24wb25XeWZiVQ%3D%3D",
+                "browseEndpointContextSupportedConfigs": {
+                 "browseEndpointContextMusicConfig": {
+                  "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+                 }
+                }
+               }
+              },
+              "thumbnailOverlay": {
+               "musicItemThumbnailOverlayRenderer": {
+                "background": {
+                 "verticalGradient": {
+                  "gradientLayerColors": [
+                   "2147483648",
+                   "0",
+                   "0"
+                  ]
+                 }
+                },
+                "content": {
+                 "musicPlayButtonRenderer": {
+                  "playNavigationEndpoint": {
+                   "watchPlaylistEndpoint": {
+                    "playlistId": "OLAK5uy_maLO1ZPrkLExzguHMqkDi0Hkn0onWyfbU"
+                   }
+                  },
+                  "playIcon": {
+                   "iconType": "PLAY_ARROW"
+                  },
+                  "pauseIcon": {
+                   "iconType": "PAUSE"
+                  },
+                  "iconColor": 4294967295,
+                  "backgroundColor": 2566914048,
+                  "activeBackgroundColor": 4278190080,
+                  "loadingIndicatorColor": 14745645,
+                  "playingIcon": {
+                   "iconType": "VOLUME_UP"
+                  },
+                  "iconLoadingColor": 1308622847,
+                  "activeScaleFactor": 1.2,
+                  "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                  "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF",
+                  "accessibilityPlayData": {
+                   "accessibilityData": {
+                    "label": "Play MEMPHIS"
+                   }
+                  },
+                  "accessibilityPauseData": {
+                   "accessibilityData": {
+                    "label": "Pause MEMPHIS"
+                   }
+                  }
+                 }
+                },
+                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+               }
+              }
+             }
+            }
+           ],
+           "continuations": [
+            {
+             "nextContinuationData": {
+              "continuation": "4qmFsgL9AhIcTVBBRFVDaGd4YXJCVUNuUEpWODcxLTQ2YkoyZxrcAjZnUDhBVWR5YjBKWGNYTkNRM0ZuUWtOcFVqVmtSamwzV1Zka2JGZ3pUblZaV0VKNllVYzVNRmd5TVRGak1teHFXRE5DYUZveVZtWmpiVlp1WVZjNWRWbFhkMU5JTUdzeFlqSTFiMWd5WkcxaVNIQkNWbXBTUlU5RWFGRmtWR1IxWVVad01GWkZXWGhoTURsTVlVYzRZVmd3TVRGak1teHFVa2RXTUZsWGJITlZSMFp1V2xaT2JHTnVXbkJaTWxWMFVqSldNRkZZU2pCaFdFNHdVa2RzZWxreU9XNWpiVVozWVVoc1VWbFhaR3hCUVVWQldsYzBRVUZXVmxSQlFVWldWWGRCUWtGUlRsWlJNbWh1WlVkR2VWRnNWa1JpYkVKTFZtcG5NMDFUTURCT2JVcExUVzFqUVVGUlJVSkJRVUZCT0hSeGVuRm5iMGRSUVVaSldrWkNhdyUzRCUzRA%3D%3D",
+              "autoloadEnabled": true,
+              "autoloadImmediately": true
+             }
+            }
+           ]
+          }
+         }
+        ],
+        "header": {
+         "musicSideAlignedItemRenderer": {
+          "startItems": [
+           {
+            "chipCloudRenderer": {
+             "chips": [
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Albums"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "browseSectionListReloadEndpoint": {
+                  "continuation": {
+                   "reloadContinuationData": {
+                    "continuation": "4qmFsgI2EhxNUEFEVUNoZ3hhckJVQ25QSlY4NzEtNDZiSjJnGhZnZ01JZWdZSUFSb0NBUUtnQmdFJTNE",
+                    "showSpinnerOverlay": true
+                   }
+                  }
+                 }
+                },
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Albums"
+                 }
+                },
+                "isSelected": true,
+                "onDeselectedCommand": {
+                 "browseSectionListReloadEndpoint": {
+                  "continuation": {
+                   "reloadContinuationData": {
+                    "continuation": "4qmFsgIwEhxNUEFEVUNoZ3hhckJVQ25QSlY4NzEtNDZiSjJnGhBnZ01HZWdRYUFnRUNvQVlC",
+                    "showSpinnerOverlay": true
+                   }
+                  }
+                 }
+                },
+                "uniqueId": "Albums"
+               }
+              },
+              {
+               "chipCloudChipRenderer": {
+                "text": {
+                 "runs": [
+                  {
+                   "text": "Singles & EPs"
+                  }
+                 ]
+                },
+                "navigationEndpoint": {
+                 "browseSectionListReloadEndpoint": {
+                  "continuation": {
+                   "reloadContinuationData": {
+                    "continuation": "4qmFsgI2EhxNUEFEVUNoZ3hhckJVQ25QSlY4NzEtNDZiSjJnGhZnZ01JZWdZSUFob0NBUUtnQmdFJTNE",
+                    "showSpinnerOverlay": true
+                   }
+                  }
+                 }
+                },
+                "accessibilityData": {
+                 "accessibilityData": {
+                  "label": "Singles & EPs"
+                 }
+                },
+                "isSelected": false,
+                "onDeselectedCommand": {
+                 "browseSectionListReloadEndpoint": {
+                  "continuation": {
+                   "reloadContinuationData": {
+                    "continuation": "4qmFsgIwEhxNUEFEVUNoZ3hhckJVQ25QSlY4NzEtNDZiSjJnGhBnZ01HZWdRYUFnRUNvQVlC",
+                    "showSpinnerOverlay": true
+                   }
+                  }
+                 }
+                },
+                "uniqueId": "Singles & EPs"
+               }
+              }
+             ]
+            }
+           }
+          ],
+          "endItems": [
+           {
+            "musicSortFilterButtonRenderer": {
+             "title": {
+              "runs": [
+               {
+                "text": "Default"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "CHEVRON_DOWN"
+             },
+             "accessibility": {
+              "accessibilityData": {
+               "label": "Sort by - Default selected, dropdown"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "header": {
+  "musicHeaderRenderer": {
+   "title": {
+    "runs": [
+     {
+      "text": "Elvis Presley"
+     }
+    ]
+   }
+  }
+ }
+}

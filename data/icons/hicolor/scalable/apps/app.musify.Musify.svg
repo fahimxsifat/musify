@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The logo of Musify -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<rect x="10" y="14" width="108" height="106" rx="25" fill="#d2d2d6"/>
+<rect x="10" y="10" width="108" height="106" rx="25" fill="#ffffff"/>
+<g transform="translate(16.5 15.5) scale(0.1856)">
+<circle cx="256" cy="256" r="135" fill="#ff73a6"/>
+<path fill="#fc3f84" d="M236 122.5A135 135 0 0 1 236 389.5A135 135 0 1 0 236 122.5Z"/>
+<path fill="#ffffff" d="M227.5 209L307.5 181.2V207L227.5 235.4Z"/>
+<circle cx="207.4" cy="305.6" r="20" fill="#ffffff"/><circle cx="287.4" cy="277.4" r="20" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7.5 231.9V280.1M38.6 183.5V328.5M69.6 199.5V312.5M100.7 149.5V362.5M131.8 119.5V203.2M131.8 308.8V392.5M162.8 53.5V158.3M162.8 353.7V458.5M193.9 74.5V136.1M193.9 375.9V437.5M224.9 31.5V124.6M224.9 387.4V480.5M256 8V121M256 391V504M287.1 31.5V124.6M287.1 387.4V480.5M318.1 74.5V136.1M318.1 375.9V437.5M349.2 53.5V158.3M349.2 353.7V458.5M380.2 119.5V203.2M380.2 308.8V392.5M411.3 149.5V362.5M442.4 199.5V312.5M473.4 183.5V328.5M504.5 231.9V280.1M162.8 353.7A135 135 0 1 0 131.8 308.8"/>
+<path d="M227.5 305.6V209L281 190.4M307.5 277.4V181.2M227.5 235.4L307.5 207"/><circle cx="207.4" cy="305.6" r="20"/><circle cx="287.4" cy="277.4" r="20"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+#!/usr/bin/python3 -I
+# SPDX-License-Identifier: MIT
+# -I: whatever is set or installed for other Python programs has no say here.
+"""Starts the installed Musify."""
+
+import sys
+
+sys.dont_write_bytecode = True  # an update must not meet compiled leftovers of the version before it
+sys.path.insert(0, "/usr/share/musify")
+
+from musify.app import main  # noqa: E402
+
+main()

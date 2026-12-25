@@ -1,0 +1,9 @@
+# New versions of Musify. GNOME Software and dnf find them here, like those of Fedora itself.
+[musify]
+name=Musify
+baseurl=@UPDATES@
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-musify
+metadata_expire=6h
+skip_if_unavailable=1

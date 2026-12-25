@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>app.musify.Musify</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT AND CC0-1.0 AND ISC AND MPL-2.0</project_license>
+  <name>Musify</name>
+  <summary>Play music from YouTube Music and your own files</summary>
+  <summary xml:lang="de">Musik von YouTube Music und eigene Dateien abspielen</summary>
+  <summary xml:lang="es">Reproduce música de YouTube Music y tus propios archivos</summary>
+  <summary xml:lang="fa">پخش موسیقی از YouTube Music و فایل‌های خودتان</summary>
+  <summary xml:lang="fr">Écoutez la musique de YouTube Music et vos propres fichiers</summary>
+  <summary xml:lang="he">השמעת מוזיקה מ-YouTube Music ומהקבצים שלך</summary>
+  <summary xml:lang="hi">YouTube Music और अपनी फ़ाइलों से संगीत चलाएं</summary>
+  <summary xml:lang="id">Putar musik dari YouTube Music dan file kamu sendiri</summary>
+  <summary xml:lang="it">Ascolta la musica di YouTube Music e i tuoi file</summary>
+  <summary xml:lang="ja">YouTube Musicと自分のファイルの音楽を再生</summary>
+  <summary xml:lang="ko">YouTube Music과 내 파일의 음악 재생</summary>
+  <summary xml:lang="pl">Odtwarzaj muzykę z YouTube Music i własne pliki</summary>
+  <summary xml:lang="pt">Ouça músicas do YouTube Music e dos seus próprios arquivos</summary>
+  <summary xml:lang="ru">Слушайте музыку из YouTube Music и свои файлы</summary>
+  <summary xml:lang="sv">Spela musik från YouTube Music och dina egna filer</summary>
+  <summary xml:lang="th">เล่นเพลงจาก YouTube Music และไฟล์ของคุณเอง</summary>
+  <summary xml:lang="tr">YouTube Music’ten ve kendi dosyalarından müzik çal</summary>
+  <summary xml:lang="vi">Phát nhạc từ YouTube Music và tệp của riêng bạn</summary>
+  <summary xml:lang="zh-HK">播放 YouTube Music 和你自己檔案中的音樂</summary>
+  <summary xml:lang="zh-TW">播放 YouTube Music 和你自己檔案中的音樂</summary>
+  <summary xml:lang="zh">播放来自 YouTube Music 和你自己文件的音乐</summary>
+  <developer id="app.musify">
+    <name>The Musify authors</name>
+  </developer>
+  <description>
+    <p>
+      Musify is a music player for your desktop. Search millions of songs, follow artists, make playlists, and read along
+      with the lyrics while a song plays. There is no account to make: your library stays on your own computer. If you have an
+      account at YouTube Music, you can connect it.
+    </p>
+    <ul>
+      <li>Songs, albums, artists, playlists and videos from YouTube Music, played by YouTube's own player</li>
+      <li>Playlists of your own, liked songs, and a history of what you played</li>
+      <li>Your account at YouTube Music, if you connect it: likes, playlists, albums and artists are the same on all your devices</li>
+      <li>Podcasts that go on where you stopped</li>
+      <li>Music for every mood, stations, and an endless queue of similar songs</li>
+      <li>Lyrics that follow the song word by word, also in Latin letters or in your language</li>
+      <li>An equalizer, the same loudness for every song, speed, and songs that fade into each other</li>
+      <li>Your own music files in the same library, on your computer, on a NAS or in a cloud</li>
+      <li>Music on your TV, with Musify as the remote control</li>
+      <li>Your replay: what you played most, when you listen, and your genres</li>
+      <li>Playlists brought along from Spotify and other apps</li>
+      <li>Listening together with friends, and your phone as a remote</li>
+      <li>Last.fm, ListenBrainz and Discord, if you connect them</li>
+      <li>Media keys, notifications and the media controls of your desktop</li>
+    </ul>
+    <p>Musify is not made or endorsed by YouTube, Google or Spotify. YouTube may show adverts.</p>
+  </description>
+  <launchable type="desktop-id">app.musify.Musify.desktop</launchable>
+  <provides>
+    <binary>musify</binary>
+  </provides>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <internet>first-run</internet>
+  </supports>
+  <branding>
+    <color type="primary" scheme_preference="light">#ffcfe0</color>
+    <color type="primary" scheme_preference="dark">#7a1440</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">intense</content_attribute>
+  </content_rating>
+  <languages>
+    <lang percentage="100">de</lang>
+    <lang percentage="100">en</lang>
+    <lang percentage="100">es</lang>
+    <lang percentage="100">fa</lang>
+    <lang percentage="100">fr</lang>
+    <lang percentage="100">he</lang>
+    <lang percentage="100">hi</lang>
+    <lang percentage="100">id</lang>
+    <lang percentage="100">it</lang>
+    <lang percentage="100">ja</lang>
+    <lang percentage="100">ko</lang>
+    <lang percentage="100">pl</lang>
+    <lang percentage="100">pt</lang>
+    <lang percentage="100">ru</lang>
+    <lang percentage="100">sv</lang>
+    <lang percentage="100">th</lang>
+    <lang percentage="100">tr</lang>
+    <lang percentage="100">vi</lang>
+    <lang percentage="100">zh</lang>
+    <lang percentage="100">zh-HK</lang>
+    <lang percentage="100">zh-TW</lang>
+  </languages>
+  <releases>
+    <release version="1.9.0" date="2026-12-25">
+      <description>
+        <p>Music for your mood, and a queue that is easier to sort.</p>
+        <ul>
+          <li>New: moods on the start page. Choose sleep, focus, workout or another one, and the whole page has music for it</li>
+          <li>New: choose several songs in the queue, and move, remove or save them together, also with the keyboard</li>
+          <li>New: pages, lyrics and covers that didn't arrive come by themselves when the internet connection is back</li>
+          <li>Better: without a connection, the search still finds your own files, your playlists and what you have saved</li>
+          <li>Better: high contrast and fewer animations are as you set them in GNOME, and large text has room even in the smallest window</li>
+          <li>Better: the search keeps its kinds on one line, where the arrow keys lead from one to the next, and the top result shows more of its title</li>
+          <li>Fixed: pressing Enter in the search while the answer was on its way could lose it</li>
+          <li>Fixed: Shift+Tab leads out of lists and stays inside questions</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.8.0" date="2026-12-25">
+      <description>
+        <p>Musify in 20 more languages.</p>
+        <ul>
+          <li>New: Musify speaks the language of your desktop, or another one that you choose in the preferences: Chinese, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish and Vietnamese</li>
+          <li>New: the names and lists of YouTube Music, its player and its captions come in that language as well</li>
+          <li>Better: titles in every script have good letters, long words in headlines stay whole, and long lines of artists show as much as fits</li>
+          <li>Better: the tiles of the start page play from their covers and show all of their names, and small windows have room for every title and button</li>
+          <li>Better: songs without an artist show nothing there, in place of "Unknown artist"</li>
+          <li>Better: liked songs and playlists follow when the tags of a file change, and the filter of your library finds words in any order</li>
+          <li>Fixed: a song from another computer in the network could be played twice</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.7.0" date="2026-12-24">
+      <description>
+        <p>Music on your TV and from your NAS.</p>
+        <ul>
+          <li>New: play on a TV. Its YouTube app plays the music, and Musify is the remote control. TVs in your network are found by themselves</li>
+          <li>New: music folders on the network, such as a NAS, a server or a cloud, play like those on this computer. Backups can go there, too</li>
+          <li>New: captions for videos, in the language you like</li>
+          <li>Listening together notices by itself when the connection is gone, and comes back</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-12-24">
+      <description>
+        <p>Your YouTube Music account.</p>
+        <ul>
+          <li>New: connect your account under Preferences → Accounts. What you like, save and follow is then the same here as on your other devices</li>
+          <li>New: the playlists of your account stand in your library. Change them, make new ones, and copy them to this computer or the other way round</li>
+          <li>New: a start page made for you, and the history of all your devices</li>
+          <li>When a song in the queue no longer exists at YouTube, those who listen along see the other songs again</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.0" date="2026-12-24">
+      <description>
+        <p>Listening together with friends, and a remote on your phone.</p>
+        <ul>
+          <li>New: start a party and give your friends its code. Everybody hears the same song at the same moment, in their own Musify, and you decide who may choose the music</li>
+          <li>New: scan a code with your phone, and it shows what plays, pauses, skips, turns the volume, and finds music to play. It only needs its browser</li>
+          <li>Musify takes far less memory after hours of use, and can no longer end by itself while it clears up</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.4.0" date="2026-12-24">
+      <description>
+        <p>Podcasts, the story behind a song, and a start page of your own.</p>
+        <ul>
+          <li>New: podcasts. Follow shows, go on where you stopped, jump back and ahead, and save episodes for later</li>
+          <li>New: a page about every song, with its most played moment, who made it, what goes with it, and comments</li>
+          <li>New: switch between a song and its video while it plays</li>
+          <li>New: choose what the start page shows, and in which order</li>
+          <li>New: your whole library as covers, and lists sorted by artist, by what you play most, and more. Each list remembers its order</li>
+          <li>New: look up what played before in the queue</li>
+          <li>New: balance between left and right, and a choice of how loud every song shall be</li>
+          <li>The names of artists and albums in the large view lead to their pages again</li>
+          <li>Similar songs no longer bring back what has just played</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-12-24">
+      <description>
+        <p>Your replay, playlists from Spotify by their link, and your accounts.</p>
+        <ul>
+          <li>New: a replay. What you played most, when you listen, and your genres, as a story and as a picture to share</li>
+          <li>New: paste the link of a playlist, an album or a song on Spotify into the search box, and Musify finds the music</li>
+          <li>New: Last.fm and ListenBrainz can keep a list of what you hear, and Discord can show it to your friends, if you connect them</li>
+          <li>New: backups that make themselves once a day. They now hold what you played as well</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-12-23">
+      <description>
+        <p>Lyrics that light up word by word, and a tab for the sound.</p>
+        <ul>
+          <li>New: more lyrics, from more places, shown in Latin letters or in your language if you like. The translation is made on your computer</li>
+          <li>New: lines of a song as a picture, to share</li>
+          <li>New: an equalizer, stereo width, vocals that can be turned down, the same loudness for every song, and speed</li>
+          <li>New: songs that fade into each other, and a choice of where the music plays</li>
+          <li>Music files follow each other without a gap, no longer get stuck at the start now and then, and come along when you plug in headphones</li>
+          <li>While a playlist is brought in, you can use the rest of Musify</li>
+          <li>Questions no longer open behind the large view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-23">
+      <description>
+        <p>Musify now fits every window, from a small one in the corner to the whole screen.</p>
+        <ul>
+          <li>New: the large view takes on the colours of the song that plays</li>
+          <li>New: full screen, the songs you played most, and music pinned to the top of your library</li>
+          <li>New: lyrics that come too early or late can be shifted, and the queue can be saved as a playlist</li>
+          <li>The screen may go dark while music plays, except in the large view</li>
+          <li>Nothing is lost when Musify is closed right after a change</li>
+          <li>Trilby is now Musify, with a new icon. Everything you had moves over at the first start</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-23">
+      <description>
+        <p>The first release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
