@@ -53,6 +53,23 @@
     </ul>
     <p>Musify is not made or endorsed by YouTube, Google or Spotify. YouTube may show adverts.</p>
   </description>
+  <url type="homepage">https://github.com/fahimxsifat/musify</url>
+  <url type="bugtracker">https://github.com/fahimxsifat/musify/issues</url>
+  <url type="vcs-browser">https://github.com/fahimxsifat/musify</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The start page, with a song that plays</caption>
+      <image>https://raw.githubusercontent.com/fahimxsifat/musify/HEAD/docs/home.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A playlist, with the lyrics of the song next to it</caption>
+      <image>https://raw.githubusercontent.com/fahimxsifat/musify/HEAD/docs/lyrics.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The large view, in the colors of the cover</caption>
+      <image>https://raw.githubusercontent.com/fahimxsifat/musify/HEAD/docs/large.png</image>
+    </screenshot>
+  </screenshots>
   <launchable type="desktop-id">app.musify.Musify.desktop</launchable>
   <provides>
     <binary>musify</binary>
@@ -96,6 +113,15 @@
     <lang percentage="100">zh-TW</lang>
   </languages>
   <releases>
+    <release version="1.9.1" date="2026-12-25">
+      <description>
+        <p>New versions now come by themselves.</p>
+        <ul>
+          <li>New: updates arrive together with those of Fedora, in GNOME Software or Discover and with dnf upgrade</li>
+          <li>New: the About window leads to Musify's home on GitHub, where you can report a problem</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.9.0" date="2026-12-25">
       <description>
         <p>Music for your mood, and a queue that is easier to sort.</p>

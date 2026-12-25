@@ -6,11 +6,12 @@
 %global app app.musify.Musify
 
 Name:           musify
-Version:        1.9.0
+Version:        1.9.1
 Release:        1
 Summary:        Music player for YouTube Music and your own files
 
 License:        MIT AND CC0-1.0 AND ISC AND MPL-2.0
+URL:            https://github.com/fahimxsifat/musify
 Source0:        %{name}-%{version}.tar.xz
 BuildArch:      noarch
 
@@ -42,6 +43,10 @@ Requires:       adwaita-sans-fonts
 Recommends:     gstreamer1-plugin-libav
 Recommends:     gstreamer1-plugin-openh264
 Recommends:     pipewire-pulseaudio
+%if 0%{?updates:1}
+# Since this version, dnf takes the key of the updates without a question (auto_import_local_keys).
+Requires:       (libdnf5 >= 5.4.7 if libdnf5)
+%endif
 # These open music folders on the network. The desktop editions have them.
 Recommends:     gvfs-fuse
 Recommends:     gvfs-smb
@@ -68,8 +73,7 @@ media keys and notifications are all there, and no account is needed.
 
 %check
 desktop-file-validate %{buildroot}%{_datadir}/applications/%{app}.desktop
-# Musify has no page on the internet to link to.
-appstreamcli validate --no-net --override=url-homepage-missing=info %{buildroot}%{_metainfodir}/%{app}.metainfo.xml
+appstreamcli validate --no-net %{buildroot}%{_metainfodir}/%{app}.metainfo.xml
 
 %files
 %license LICENSE LICENSES/Bergamot.txt LICENSES/Lucide.txt LICENSES/MusicBrainz.txt
@@ -85,6 +89,10 @@ appstreamcli validate --no-net --override=url-homepage-missing=info %{buildroot}
 %endif
 
 %changelog
+* Fri Dec 25 2026 The Musify authors <musify@localhost> - 1.9.1-1
+- New versions come by themselves, together with the updates of Fedora
+- The About window leads to Musify's home on GitHub, where problems can be reported
+
 * Fri Dec 25 2026 The Musify authors <musify@localhost> - 1.9.0-1
 - Moods on the start page: sleep, focus, workout and others give the whole page music for them
 - Several songs in the queue can be chosen, and moved, removed or saved together, also with

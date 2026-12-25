@@ -3,23 +3,37 @@
 A music player for Fedora. It plays the music of YouTube Music and the music files on your computer, in one library. You don't need
 an account, but can connect the one you have.
 
+![The start page of Musify, with a song that plays](docs/home.png)
+
 ## Installing
 
-Download `musify-1.9.0-1.noarch.rpm`, open a terminal in the folder it is in, and type:
+Open a terminal and type:
 
 ```bash
-sudo dnf install ./musify-1.9.0-1.noarch.rpm
+sudo dnf install https://github.com/fahimxsifat/musify/raw/HEAD/updates/musify.rpm
 ```
 
-Musify is then in your app menu. It needs Fedora 44 or newer; everything else it uses is installed along with it.
-On Fedora Silverblue or Kinoite the command is `rpm-ostree install ./musify-1.9.0-1.noarch.rpm`, followed by a restart.
+Musify is then in your app menu, and new versions come by themselves, together with those of Fedora. It needs Fedora 44 or newer;
+everything else it uses is installed along with it.
 
-The same command installs a newer version over an older one. Everything you have stays. That is also true for Trilby, which was the
-name of this app up to version 1.0.0: Musify takes its place, and its library moves over at the first start.
+The same command installs it over an older version. Everything you have stays. That is also true for Trilby, which was the name of
+this app up to version 1.0.0: Musify takes its place, and its library moves over at the first start.
 
 To remove it: `sudo dnf remove musify`. Your library stays in `~/.local/share/musify` until you delete that folder.
 
+On Fedora Silverblue and Kinoite, type these one after another, and restart the computer:
+
+```bash
+sudo curl -sSLo /etc/pki/rpm-gpg/RPM-GPG-KEY-musify https://github.com/fahimxsifat/musify/raw/HEAD/packaging/RPM-GPG-KEY-musify
+sudo curl -sSLo /etc/yum.repos.d/musify.repo https://github.com/fahimxsifat/musify/raw/HEAD/updates/musify.repo
+rpm-ostree install musify
+```
+
 ## What it does
+
+| Lyrics that follow the song | The large view |
+| --- | --- |
+| ![A playlist, with the lyrics of the song next to it](docs/lyrics.png) | ![The large view, in the colours of the cover](docs/large.png) |
 
 - **Search** for songs, albums, artists, playlists, videos and podcasts. Links to YouTube and YouTube Music can be pasted into the
   search box.
@@ -54,8 +68,8 @@ To remove it: `sudo dnf remove musify`. Your library stays in `~/.local/share/mu
   come from CSV and M3U files.
 - **Last.fm, ListenBrainz and Discord**, if you connect them: the first two keep a list of the songs you have heard, and Discord
   shows your friends what is playing.
-- **At home on the desktop**: media keys, the media controls in the top bar, notifications, and music that plays on after
-  the window is closed. (Preferences has a switch for that.)
+- **At home on the desktop**: media keys, the media controls in the top bar, notifications, and music that plays on after the window
+  is closed. (Preferences has a switch for that.)
 - **In your language**: Chinese (simplified and traditional), English, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese,
   Korean, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish and Vietnamese. Musify speaks the language of your
   desktop, or the one you choose in the preferences, and asks YouTube Music for names and lists in it. Persian and Hebrew go from
@@ -84,8 +98,8 @@ The menu has the whole list under "Keyboard shortcuts".
 
 ## Good to know
 
-- Songs from YouTube Music are played by YouTube's own player, which is why its picture is visible, and why there can be
-  adverts. Musify doesn't download songs and doesn't get around anything.
+- Songs from YouTube Music are played by YouTube's own player, which is why its picture is visible, and why there can be adverts.
+  Musify doesn't download these songs and doesn't get around anything.
 - Musify reads the catalogue from the pages YouTube Music itself uses. YouTube can change these. Searching and browsing may
   then stop working until Musify is updated; your library and your own files keep working.
 - To connect YouTube Music, open Preferences → Accounts. If you are signed in to YouTube in Firefox (LibreWolf and Zen work too),
@@ -126,16 +140,11 @@ Musify is not made or endorsed by YouTube, Google or Spotify.
 
 ## Updates
 
+They come with the updates of Fedora, in GNOME Software or Discover and with `dnf upgrade`. A version that was installed from a file
+before 1.9.1 doesn't know yet where to look: the command above brings it up to date, and from then on it does.
+
 When a new version needs the library in another form, it first puts a copy next to it, for example `library.db.version-1`.
 An older version leaves a library alone that a newer one has changed, and says so.
-
-New versions can also come by themselves, together with those of Fedora, in GNOME Software and with `dnf upgrade`. For that they
-need a place online, a folder at an address that begins with `https://`:
-
-1. `make key` makes the key that signs new versions, once. Keep a copy of it (`gpg --export-secret-keys`): without it no computer
-   will accept the next version.
-2. `make repo UPDATES=https://…` builds the package and the folder `dist/repo`, which goes to that address. Install the package
-   from there once. From then on every version you add this way is found.
 
 ## For developers
 
@@ -152,7 +161,21 @@ languages. `make test` says which ones are missing.
 
 [tests/README.md](tests/README.md) tells about the tests that open real windows and install real packages.
 
-MIT licence. The icons are from [Lucide](https://lucide.dev), under the ISC licence. Lyrics are translated by the engine of the
+### A new version
+
+GitHub tries every change on the Fedoras that people use. A change that is pushed to `main` with a new version number goes online
+after that: as a signed package in the folder `updates`, where dnf looks for it, and on the page of
+[releases](https://github.com/fahimxsifat/musify/releases). The number is in `musify/__init__.py`, `packaging/musify.spec` and
+`data/app.musify.Musify.metainfo.xml`, and the last two say what is new. `make test` tells if one was forgotten.
+
+The package is signed with a key that only the owner of this repository has. GitHub knows it as the secret `SIGNING_KEY`. Whoever
+wants to bring out their own Musify makes their own key with `make key`, after removing the public half of this one,
+`packaging/RPM-GPG-KEY-musify`, and gives GitHub the secret half: `gpg --armor --export-secret-keys "=Musify updates"`. Keep a copy
+of it, because without it no computer accepts the next version. `make repo UPDATES=https://…` does the same without GitHub.
+
+## Licence
+
+MIT. The icons are from [Lucide](https://lucide.dev), under the ISC licence. Lyrics are translated by the engine of the
 [Bergamot project](https://github.com/browsermt/bergamot-translator) in `musify/translator`, under the Mozilla Public License 2.0.
 The list of genres is that of [MusicBrainz](https://musicbrainz.org/genres), in the public domain (CC0). Which genres an artist has
 comes from MusicBrainz too, under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).

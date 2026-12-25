@@ -21,6 +21,7 @@ from .sharepage import SharePage  # noqa: E402
 from .shortcuts import sections  # noqa: E402
 from .words import tr  # noqa: E402
 
+HOME = "https://github.com/fahimxsifat/musify"
 LUCIDE = """Copyright (c) Lucide Icons and Contributors 2026. Portions of Lucide come from Feather (MIT),
 Copyright (c) 2013-present Cole Bemis.
 
@@ -340,6 +341,7 @@ def _system():
 def show_about(window, icon):
     dialog = Adw.AboutDialog(
         application_name="Musify", application_icon=icon, version=__version__, license_type=Gtk.License.MIT_X11,
+        website=HOME, issue_url=f"{HOME}/issues",
         copyright=tr("© 2026 The Musify contributors"), debug_info=_system(), debug_info_filename="musify.txt",
         comments=tr("Search, playlists, lyrics and your own music files in one place.\n\n"
                  "Songs play in YouTube's own player, and the catalogue is that of YouTube Music. Musify is not made by, "

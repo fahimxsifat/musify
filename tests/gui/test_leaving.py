@@ -85,6 +85,13 @@ def test_quitting_ends_the_music(playing, notifications):
     assert ends(playing) and notifications == []
 
 
+def test_the_about_window_leads_to_where_problems_are_reported(app):
+    app.window.activate_action("win.about")
+    about = app.until(app.dialog, what="the dialog")
+    assert about.get_website() == "https://github.com/fahimxsifat/musify"
+    assert about.get_issue_url() == "https://github.com/fahimxsifat/musify/issues"
+
+
 @pytest.mark.parametrize("dialog", ["about", "preferences", "shortcuts"])
 def test_quitting_does_not_wait_for_a_dialog_that_is_open(app, dialog):
     app.window.activate_action(f"win.{dialog}")

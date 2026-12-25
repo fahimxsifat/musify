@@ -3,12 +3,13 @@
 # Runs the tests here with real servers: a NAS (Samba), a cloud (WebDAV) and a server (SFTP), and with a second NAS and two TVs that
 # announce themselves in a small network of its own. This installs packages, makes users and changes settings all over the system, so
 # it is for a container that is thrown away afterwards, and it only runs with THROWAWAY=yes. ../README.md has the whole command.
+# shellcheck disable=SC2086
 [ "$THROWAWAY" = yes ] || { echo "This is only for a container that is thrown away afterwards."; exit 1; }
 set -e
 cd "$(dirname "$(realpath "$0")")/../.."
 
 needed="python3-pytest python3-gobject python3-mutagen gstreamer1-plugins-base gstreamer1-plugins-good gvfs gvfs-fuse gvfs-smb
-        samba httpd httpd-tools openssh-server openssh-clients avahi avahi-tools gssdp dbus-daemon iproute procps-ng util-linux"
+        samba httpd httpd-tools openssh-server openssh-clients avahi avahi-tools nss-mdns gssdp dbus-daemon iproute procps-ng util-linux"
 rpm -q $needed >/dev/null || dnf -y install $needed
 
 echo "127.0.0.1 nas cloud server" >> /etc/hosts
@@ -135,7 +136,7 @@ while read -r signal names < /tmp/orders; do
 done &
 
 chmod 666 /dev/fuse
-mkdir -p -m 700 /tmp/runtime
+mkdir -m 700 /tmp/runtime
 chown someone:someone /tmp/runtime
 runuser -u someone -- env XDG_RUNTIME_DIR=/tmp/runtime PYTHONDONTWRITEBYTECODE=1 dbus-run-session -- \
   python3 -m pytest -p no:cacheprovider tests/network "$@"

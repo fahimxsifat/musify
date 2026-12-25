@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: MIT
+# Tries every change on the Fedoras that people use. A new version in "main" goes online after that; README.md tells about it.
+name: Musify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  CODE: https://codeload.github.com/${{ github.repository }}/tar.gz/${{ github.sha }}
+
+jobs:
+  tests:
+    name: Fedora ${{ matrix.fedora }}, ${{ matrix.tests }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        fedora: [44, 45]
+        tests: [quick, windows 1/4, windows 2/4, windows 3/4, windows 4/4, gnome, network, updating]
+    container:
+      image: registry.fedoraproject.org/fedora:${{ matrix.fedora }}
+      options: --privileged --init --shm-size 1g
+    steps:
+      - name: Fetch the code
+        run: curl --retry 5 -sSfL "$CODE" | tar xz --strip-components 1
+      - name: Test it
+        run: bash tests/container.sh ${{ matrix.tests }}
+        env:
+          THROWAWAY: "yes"
+
+  online:
+    name: Put a new version online
+    needs: tests
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: online
+    permissions:
+      contents: write
+    container: registry.fedoraproject.org/fedora:45
+    steps:
+      - name: Fetch the code
+        run: curl --retry 5 -sSfL "$CODE" | tar xz --strip-components 1
+      - name: Put it online if it is new
+        run: bash packaging/publish.sh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}

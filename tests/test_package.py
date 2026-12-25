@@ -15,6 +15,7 @@ from musify.words import LANGUAGES
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SPEC = (ROOT / "packaging" / "musify.spec").read_text(encoding="utf-8")
+README = (ROOT / "README.md").read_text(encoding="utf-8")
 ABOUT = xml.etree.ElementTree.parse(ROOT / "data" / f"{APP_ID}.metainfo.xml").getroot()
 
 
@@ -29,7 +30,17 @@ def test_the_version_is_the_same_everywhere():
     assert re.search(r"^Version: +(\S+)", SPEC, re.M).group(1) == __version__
     assert ABOUT.find("releases/release").get("version") == __version__
     assert re.search(r"^\* .* - (\S+)-\d+$", SPEC, re.M).group(1) == __version__
-    assert f"musify-{__version__}-1.noarch.rpm" in (ROOT / "README.md").read_text(encoding="utf-8")
+
+
+def test_its_home_is_the_same_everywhere():
+    home = re.search(r"^URL: +(\S+)", SPEC, re.M).group(1)
+    assert {one.get("type"): one.text for one in ABOUT.iterfind("url")} == {"homepage": home, "bugtracker": f"{home}/issues", "vcs-browser": home}
+    assert f"sudo dnf install {home}/raw/HEAD/updates/musify.rpm" in README
+    assert f'"{home}"' in (ROOT / "musify" / "dialogs.py").read_text(encoding="utf-8")
+    pictures = [one.text for one in ABOUT.iterfind("screenshots/screenshot/image")]
+    assert pictures
+    for address in pictures:
+        assert (ROOT / address.removeprefix(home.replace("github.com", "raw.githubusercontent.com") + "/HEAD/")).is_file(), address
 
 
 def test_the_software_centre_knows_the_languages():
